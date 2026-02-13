@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+</head>
+<body>
+    <header><h1 style="text-align: center;">SchoolTec</h1>
+        <div style="display: flex; justify-content: center;">
+            <img src="Imagenes/images.png" alt="Logo" width="400" height="200" alt="Centrada">
+        </div>
+    </header>
+    <nav>
+        <ol type="I">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="a_cerca.html ">A cerca de nosotros</a></li>
+        </ol>
+    </nav>
+    <main>
+        <section>
+            <form action="exitoso.html">
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" name="" id="nombre" placeholder="Ingrese su nombre" required><br><br>
+                    <label for="curp">CURP</label>
+                    <input type="text" minlength="18" id="curp" placeholder="Ingrese su CURP" required><br><br>
+                    <label for="nacimiento">Fecha de Nacimiento</label>
+                    <input type="date" name="" id="fecha"><br><br>
+                    <label for="edad">Edad</label>
+                    <input type="number" name="" id="edad" min="1" max="80"><br><br>                    
+                    <label for="correo">Correo Institucional</label>
+                    <input type="email" name="" id="email" placeholder="Ingrese su correo" required><br><br>
+                    <label for="telefono">Telefono</label>
+                    <input type="text" minlength="10" maxlength="10" id="telefono" placeholder="Ingrese su telefono"><br>
+                </fieldset>
+                <fieldset>
+                    <legend>Datos Academicos</legend>
+                    <label for="aspirante">Tipo de aspirante</label><br>
+                    <label for="N">Nuevo ingreso</label>
+                    <input type="radio" id="N" name="aspirante"><br>
+                    <label for="R">Reingreso</label>
+                    <input type="radio" id="R" name="aspirante"><br><br>
+                    <label for="carrera">Carrera</label><br>
+                    <select name="lista" id="carera">
+                        <option value="">Ing. en Tecnologias de la informacion</option>
+                        <option value="">Ing. en Ciencias de la computacion</option>
+                        <option value="">Lic. en Ciencias de la computacion</option>
+                        <option value="">Ciberseguridad</option>
+                        <option value="">Ciencia de Datos</option>
+                    </select><br><br>
+                    <label for="modalidad">Modalidad</label><br>
+                    <label for="P">Precensial</label>
+                    <input type="radio" id="P" name="modalidad"><br>
+                    <label for="E">En linea</label>
+                    <input type="radio" id="E" name="modalidad"><br><br>
+                    <label for="semestre">Semestre</label>
+                    <input type="number" min="1" max="10"><br><br>
+                    <label for="promedio">Promedio anterior</label>
+                    <input type="number" step="0.1" name="" id="promedio"><br>      
+                </fieldset>
+                <fieldset>
+                    <legend>Documentación</legend>
+                    <label for="acta">Acta de Nacimiento</label>
+                    <input type="file" id="acta" name="" accept=".pdf"><br><br>
+                    <label for="certificado">Certificado de Estudios</label>
+                    <input type="file" id="certificado" name="" accept=".pdf"><br><br>
+                    <label for="beca">¿Cuenta con beca?</label><br>
+                    <label for="S">Si</label>
+                    <input type="radio" id="S" name="beca"><br>
+                    <label for="N">No</label>
+                    <input type="radio" id="N" name="beca"><br><br>
+                    <label for="beca">Tipo de beca </label>
+                    <select name="lista" id="beca">
+                        <option value="">--------------------</option>
+                        <option value="">Excelencia Academica</option>
+                        <option value="">Talentos deportivos</option>
+                        <option value="">Alimenticia</option>
+                        <option value="">Socio economica</option>
+                    </select><br>
+                </fieldset>
+                <fieldset>
+                    <legend>Cuenta de Acceso</legend>
+                    <label for="usuario">Nombre de Usuario</label>
+                    <input type="text" name="" id="usuario" placeholder="Ingrese nombre de usuario" required><br><br>
+                    <label for="Contraseña">Contraseña</label>
+                    <input type="password" size="8" maxlength="8" placeholder="Contraseña" required><br>
+                    <label for="Contraseña">Validar Contraseña</label>
+                    <input type="password" size="8" maxlength="8" placeholder="Contraseña" required><br><br>
+                    <label for="terminos"><a href="terminos.html">Terminos y condiciones</a></label>
+                    <input type="radio" id="terminos" required>
+                </fieldset>
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Reestablecer">
+            </form>
+        </section>
+    </main>
+    
+</body>
+</html>
